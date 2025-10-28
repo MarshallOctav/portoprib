@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<!-- Last Published: Thu May 01 2025 01:31:21 GMT+0000 (Coordinated Universal Time) -->
+<html
+  data-wf-domain="www.enricodeiana.design"
+  data-wf-page="622e924727081c39975453fb"
+  data-wf-site="61b74db330d7740923e4176b"
+>
+  <head>
+    <meta charset="utf-8" />
+    <title>Projek Marshall</title>
+    <meta
+      content="Pricing • Enrico Deiana – Creative Portfolio"
+      property="og:title"
+    />
+    <meta
+      content="Pricing • Enrico Deiana – Creative Portfolio"
+      property="twitter:title"
+    />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <link
+      href="https://cdn.prod.website-files.com/61b74db330d7740923e4176b/css/enricodeiana.webflow.shared.7d338af89.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link
+      href="https://fonts.gstatic.com"
+      rel="preconnect"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
+      type="text/javascript"
+    ></script>
+    <script type="text/javascript">
+      WebFont.load({
+        google: {
+          families: [
+            "Ubuntu:300,300italic,400,400italic,500,500italic,700,700italic",
+            "Exo:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic",
+          ],
+        },
+      });
+    </script>
+    <script type="text/javascript">
+      !(function (o, c) {
+        var n = c.documentElement,
+          t = " w-mod-";
+        (n.className += t + "js"),
+          ("ontouchstart" in o ||
+            (o.DocumentTouch && c instanceof DocumentTouch)) &&
+            (n.className += t + "touch");
+      })(window, document);
+    </script>
+    <link
+      href="https://cdn.prod.website-files.com/61b74db330d7740923e4176b/61f01d7ba1baa96c042116eb_Group%20249.png"
+      rel="shortcut icon"
+      type="image/x-icon"
+    />
+    <link
+      href="https://cdn.prod.website-files.com/61b74db330d7740923e4176b/61f01db89858be4827b797da_256X256.png"
+      rel="apple-touch-icon"
+    />
+    <script
+      async=""
+      src="https://www.googletagmanager.com/gtag/js?id=UA-223355444-1"
+    ></script>
+    <script type="text/javascript">
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "UA-223355444-1", { anonymize_ip: false });
+    </script>
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      /* Added styles for projects section */
+      .projects-section {
+        padding: 80px 0;
+      }
+      
+      .section-title {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 2.5rem;
+        color: #333;
+      }
+      
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      
+      .project-card {
+        border-radius: 12px;
+        overflow: hidden;
+        background: #fff;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+        position: relative;
+        cursor: pointer;
+      }
+      
+      .project-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+      }
+      
+      .project-img {
+        height: 200px;
+        overflow: hidden;
+        position: relative;
+      }
+      
+      .project-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+      
+      .project-card:hover .project-img img {
+        transform: scale(1.05);
+      }
+      
+      .project-content {
+        padding: 20px;
+      }
+      
+      .project-title {
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-size: 1.4rem;
+        color: #222;
+      }
+      
+      .tech-stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 15px;
+      }
+      
+      .tech-chip {
+        background: #f0f4f8;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        color: #4a5568;
+      }
+      
+      .feature-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      
+      .feature-list li {
+        position: relative;
+        padding-left: 20px;
+        margin-bottom: 8px;
+        color: #4a5568;
+        font-size: 0.95rem;
+      }
+      
+      .feature-list li:before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 8px;
+        width: 8px;
+        height: 8px;
+        background: #4299e1;
+        border-radius: 50%;
+      }
+      
+      /* Project Detail Styles */
+      .project-detail {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+      }
+      
+      .project-detail.active {
+        opacity: 1;
+        visibility: visible;
+      }
+      
+      .detail-container {
+        width: 90%;
+        max-width: 1000px;
+        max-height: 90vh;
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        position: relative;
+      }
+      
+      .swiper-container {
+        width: 100%;
+        height: 500px;
+      }
+      
+      .swiper-slide {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #000;
+      }
+      
+      .swiper-slide img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+      }
+      
+      .close-detail {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background: #fff;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 10;
+        font-size: 1.5rem;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      }
+      
+      .project-info {
+        padding: 20px;
+        background: #f8fafc;
+      }
+      
+      .project-info h3 {
+        margin-top: 0;
+        color: #2d3748;
+      }
+      
+      @media (max-width: 768px) {
+        .projects-grid {
+          grid-template-columns: 1fr;
+        }
+        
+        .swiper-container {
+          height: 300px;
+        }
+      }
+    </style>
+
+    <style>
+      html,
+      body {
+        overscroll-behavior: none;
+      }
+    </style>
+
+    <!-- Hotjar Tracking Code for https://www.enricodeiana.design/ -->
+    <script>
+      (function (h, o, t, j, a, r) {
+        h.hj =
+          h.hj ||
+          function () {
+            (h.hj.q = h.hj.q || []).push(arguments);
+          };
+        h._hjSettings = { hjid: 2890304, hjsv: 6 };
+        a = o.getElementsByTagName("head")[0];
+        r = o.createElement("script");
+        r.async = 1;
+        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+        a.appendChild(r);
+      })(window, document, "https://static.hotjar.com/c/hotjar-", ".js?sv=");
+    </script>
+    <script type="text/javascript">
+      window.__WEBFLOW_CURRENCY_SETTINGS = {
+        currencyCode: "USD",
+        symbol: "$",
+        decimal: ".",
+        fractionDigits: 2,
+        group: ",",
+        template:
+          '{{wf {"path":"symbol","type":"PlainText"} }} {{wf {"path":"amount","type":"CommercePrice"} }} {{wf {"path":"currencyCode","type":"PlainText"} }}',
+        hideDecimalForWholeNumbers: false,
+      };
+    </script>
+  </head>
+  <body class="body light-mode">
+    <div class="w-embed">
+      <div
+        id="awwwards"
+        style="
+          position: fixed;
+          z-index: 999;
+          transform: translateY(-50%);
+          top: 89%;
+          right: 0;
+        "
+      >
+       
+      </div>
+    </div>
+    <div class="w-embed">
+      <style>
+        .cursor-wrap,
+        .work-num,
+        .certificate-img,
+        .work-top-img,
+        .radio-txt {
+          pointer-events: none;
+        }
+        body:hover .cursor-wrap {
+          opacity: 1;
+        }
+      </style>
+
+      <style>
+        @media only screen and (min-width: 1600px) {
+          body {
+            font-size: 16px;
+          }
+        }
+      </style>
+
+      <style>
+        @media only screen and (min-width: 1200px) {
+          .p2 {
+            font-size: 15px;
+          }
+          .awards-item {
+            font-size: 20px;
+          }
+        }
+      </style>
+
+      <style>
+        @media only screen and (min-width: 992px) and (max-width: 1600px) {
+          .p {
+            font-size: 15px;
+          }
+        }
+      </style>
+
+      <style>
+        @media only screen and (min-width: 992px) and (max-width: 1400px) {
+          .p20 {
+            font-size: 17px;
+          }
+        }
+      </style>
+    </div>
+    <div class="cursor-wrap mbm-ex">
+      <div class="cursor-dot"></div>
+      <div class="w-embed">
+        <style>
+          .cursor-wrap {
+            pointer-events: none;
+          }
+        </style>
+      </div>
+    </div>
+   <div class="loader">
+      <div class="nav-bg">
+        
+      </div>
+      <div class="loader-bottom-img"></div>
+    </div>
+    <div
+      data-collapse="all"
+      data-animation="default"
+      data-duration="0"
+      data-easing="ease"
+      data-easing2="ease"
+      role="banner"
+      class="navbar w-nav"
+    >
+      
+      <div class="w-layout-grid navbar-1-grid">
+        <div
+          id="w-node-_7a4437cb-d7a6-fb27-2505-034154425d32-54425d2e"
+          class="navbar-1-controls"
+        >
+        <nav role="navigation" class="navbar-1-menu w-nav-menu">
+            <div class="w-layout-grid nav-menu-1-grid">
+              <div
+                id="w-node-ce2b1832-eb21-95c5-4b33-be4b9118f441-54425d2e"
+                class="w-layout-grid nav-menu-1-column"
+              >
+              <div class="nav-menu-1-row">
+                <a
+                  data-w-id="3c6be441-5893-bcf0-a1f6-85ddef9b896f"
+                  href="index.html"
+                  class="navbar-1-link-wrapper link w-inline-block"
+                  ><div class="navbar-1-link">
+                    <div class="nav-rotate-1st font-alternative">beranda</div>
+                  </div>
+                  <div class="navbar-1-link font-alternative">
+                    <div class="nav-hidden-rotate-1st">beranda</div>
+                  </div></a
+                >
+              </div>
+                <div
+                  id="w-node-_70af9e42-391c-f14e-3054-9cf16bbf6dbe-54425d2e"
+                  class="nav-menu-1-row"
+                >
+                  <a
+                    data-w-id="e526b81d-7534-deea-2c9b-03fc9b028b23"
+                    href="profil.html"
+                    class="navbar-1-link-wrapper link w-inline-block"
+                    ><div class="navbar-1-link">
+                      <div class="nav-rotate-1st">profil</div>
+                    </div>
+                    <div class="navbar-1-link font-alternative">
+                      <div class="nav-hidden-rotate-1st">profil</div>
+                    </div></a
+                  >
+                </div>
+
+                <div
+                id="w-node-_70af9e42-391c-f14e-3054-9cf16bbf6dbe-54425d2e"
+                class="nav-menu-1-row"
+              >
+                <a
+                  data-w-id="e526b81d-7534-deea-2c9b-03fc9b028b23"
+                  href="projek.html"
+                  class="navbar-1-link-wrapper link w-inline-block"
+                  ><div class="navbar-1-link">
+                    <div class="nav-rotate-1st">projek</div>
+                  </div>
+                  <div class="navbar-1-link font-alternative">
+                    <div class="nav-hidden-rotate-1st">projek</div>
+                  </div></a
+                >
+              </div>
+                
+                <div class="nav-menu-1-row">
+                  <a
+                    data-w-id="588021ae-02a3-70cf-2070-b315a25b3e8b"
+                    href="kontak.html"
+                    class="navbar-1-link-wrapper link w-inline-block"
+                    ><div class="navbar-1-link">
+                      <div class="nav-rotate-1st">kontak</div>
+                     
+                    </div>
+                    <div class="navbar-1-link font-alternative">
+                      <div class="nav-hidden-rotate-1st">kontak</div>
+                     
+                    </div></a
+                  >
+
+                </div>
+              </div>
+              </div>
+            </div>
+            </div>
+          </nav>
+            <div
+              id="w-node-_7a4437cb-d7a6-fb27-2505-034154425d3a-54425d2e"
+              data-w-id="7a4437cb-d7a6-fb27-2505-034154425d3a"
+              class="menu-button-1 w-nav-button"
+            >
+              <a
+                data-w-id="5e3864b0-501e-9a68-e6a7-d3046c9e5093"
+                href="#"
+                class="menu-button-wrapper button-border-image link-circle-button w-inline-block"
+                ><div class="close-top"></div>
+                <div class="close-bottom"></div
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="hero" class="hero-portrait-section">
+        <div class="hero-portrait-scrolling-wrapper"></div>
+        <div class="hero-portrait-title">
+          <div class="hero-portrait-name">
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-1st"
+              >
+                P
+              </div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-2nd"
+              >
+                r
+              </div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-3rd"
+              >
+                o
+              </div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-3rd"
+              >
+                j
+              </div>
+            </div>
+            <div class="perspective">
+              <div class="load-rotated-3rd _01">e</div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-4th"
+              >
+                k
+              </div>
+            </div>
+          </div>
+          
+          <div class="hero-portrait-surname">
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-6th"
+              >
+                m
+              </div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-7th"
+              >
+                a
+              </div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-7th"
+              >
+                r
+              </div>
+            </div>
+            <div class="perspective"></div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-9th"
+              >
+                s
+              </div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-9th"
+              >
+                h
+              </div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-9th"
+              >
+                a
+              </div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-9th"
+              >
+                l
+              </div>
+            </div>
+            <div class="perspective">
+              <div
+                style="
+                  -webkit-transform: translate3d(5vw, 20vh, -15vw)
+                    scale3d(1, 1, 1) rotateX(0) rotateY(90deg) rotateZ(0)
+                    skew(0, 0);
+                  -moz-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  -ms-transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform: translate3d(5vw, 20vh, -15vw) scale3d(1, 1, 1)
+                    rotateX(0) rotateY(90deg) rotateZ(0) skew(0, 0);
+                  transform-style: preserve-3d;
+                  opacity: 0;
+                "
+                class="load-rotated-9th"
+              >
+                l
+              </div>
+            </div>
+        </div>
+      </div>
+    </div>
+    <section
+      data-w-id="67894555-b402-83c4-2b09-82f6e75e4e84"
+      style="
+        -webkit-transform: translate3d(0, 130px, 0) scale3d(1, 1, 1) rotateX(0)
+          rotateY(0) rotateZ(0) skew(0, 0);
+        -moz-transform: translate3d(0, 130px, 0) scale3d(1, 1, 1) rotateX(0)
+          rotateY(0) rotateZ(0) skew(0, 0);
+        -ms-transform: translate3d(0, 130px, 0) scale3d(1, 1, 1) rotateX(0)
+          rotateY(0) rotateZ(0) skew(0, 0);
+        transform: translate3d(0, 130px, 0) scale3d(1, 1, 1) rotateX(0)
+          rotateY(0) rotateZ(0) skew(0, 0);
+      "
+      class="content-section-services-2"
+    >
+      <div class="scrolldown-container">
+        <div class="scroll-down-box">
+          <div
+            data-w-id="29171a7c-45fe-2571-eb82-a9c27ee1ee06"
+            style="
+              -webkit-transform: translate3d(0, 0px, 0) scale3d(1, 1, 1)
+                rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);
+              -moz-transform: translate3d(0, 0px, 0) scale3d(1, 1, 1) rotateX(0)
+                rotateY(0) rotateZ(0) skew(0, 0);
+              -ms-transform: translate3d(0, 0px, 0) scale3d(1, 1, 1) rotateX(0)
+                rotateY(0) rotateZ(0) skew(0, 0);
+              transform: translate3d(0, 0px, 0) scale3d(1, 1, 1) rotateX(0)
+                rotateY(0) rotateZ(0) skew(0, 0);
+            "
+            class="scroll-down-img"
+          >
+            <img
+              src="https://cdn.prod.website-files.com/61b74db330d7740923e4176b/6227e664b668347ca61f90c1_Scroll%20down.svg"
+              loading="lazy"
+              data-w-id="bc9f22a9-5f9f-f773-3774-bc21e72875fb"
+              alt=""
+              class="image-8 _01"
+            /><img
+              src="https://cdn.prod.website-files.com/61b74db330d7740923e4176b/6227e664b668347ca61f90c1_Scroll%20down.svg"
+              loading="lazy"
+              data-w-id="38cecddb-e401-841c-00fc-0759daf0d1ca"
+              alt=""
+              class="image-8 _02"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        data-w-id="67894555-b402-83c4-2b09-82f6e75e4e85"
+        class="container-m-3"
+      >
+        <!-- Projects Section -->
+        <section class="projects-section">
+          <div class="container">
+          
+            
+            <div class="projects-grid">
+              <!-- Project 1 -->
+              <div class="project-card" data-project="absensi">
+                <div class="project-img">
+                  <img src="storage/absensi_admin.png" alt="Sistem Absensi">
+                </div>
+                <div class="project-content">
+                  <h3 class="project-title">Sistem Absensi Digital</h3>
+                  <div class="tech-stack">
+                    <div class="tech-chip">Laravel</div>
+                    <div class="tech-chip">PHP</div>
+                    <div class="tech-chip">JavaScript</div>
+                  </div>
+                  <ul class="feature-list">
+                    <li>Webcam Integration</li>
+                    <li>Real-time Absen</li>
+                    <li>Geolocation Tracking</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <!-- Project 2 -->
+              <div class="project-card" data-project="figma">
+                <div class="project-img">
+                  <img src="storage/figma2.png" alt="Desain Figma">
+                </div>
+                <div class="project-content">
+                  <h3 class="project-title">Desain Figma Aplikasi</h3>
+                  <div class="tech-stack">
+                    <div class="tech-chip">Figma</div>
+                    <div class="tech-chip">UI/UX</div>
+                    <div class="tech-chip">Prototyping</div>
+                  </div>
+                  <ul class="feature-list">
+                    <li>User Flow Design</li>
+                    <li>Interactive Prototypes</li>
+                    <li>Design System</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <!-- Project 3 -->
+              <div class="project-card" data-project="kepribadian">
+                <div class="project-img">
+                  <img src="storage/mbti_user1.png" alt="Tes Kepribadian">
+                </div>
+                <div class="project-content">
+                  <h3 class="project-title">Web Tes Kepribadian</h3>
+                  <div class="tech-stack">
+                    <div class="tech-chip">HTML/CSS</div>
+                    <div class="tech-chip">JavaScript</div>
+                    <div class="tech-chip">MBTI</div>
+                  </div>
+                  <ul class="feature-list">
+                    <li>Personality Assessment</li>
+                    <li>Result Analysis</li>
+                    <li>Responsive Design</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <!-- Project 4 -->
+              <div class="project-card" data-project="ecommerce">
+                <div class="project-img">
+                  <img src="storage/produk.jpeg" alt="E-Commerce Produk">
+                </div>
+                <div class="project-content">
+                  <h3 class="project-title">Web E-Commerce Produk</h3>
+                  <div class="tech-stack">
+                    <div class="tech-chip">React</div>
+                    <div class="tech-chip">Node.js</div>
+                    <div class="tech-chip">MongoDB</div>
+                  </div>
+                  <ul class="feature-list">
+                    <li>Product Catalog</li>
+                    <li>Cart & Checkout</li>
+                    <li>Payment Integration</li>
+                  </ul>
+                </div>
+              </div>
+              
+              <!-- Project 5 -->
+              <div class="project-card" data-project="caffe">
+                <div class="project-img">
+                  <img src="storage/caffe_admin.png" alt="E-Commerce Caffe">
+                </div>
+                <div class="project-content">
+                  <h3 class="project-title">Web E-Commerce Caffe</h3>
+                  <div class="tech-stack">
+                    <div class="tech-chip">Vue.js</div>
+                    <div class="tech-chip">Express</div>
+                    <div class="tech-chip">MySQL</div>
+                  </div>
+                  <ul class="feature-list">
+                    <li>Menu Management</li>
+                    <li>Online Ordering</li>
+                    <li>Reservation System</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Project Detail Modal -->
+        <div class="project-detail" id="projectDetail">
+          <div class="detail-container">
+            <div class="close-detail" id="closeDetail">&times;</div>
+            <div class="swiper-container">
+              <div class="swiper-wrapper" id="swiperWrapper">
+                <!-- Slides will be added by JavaScript -->
+              </div>
+              <!-- Add Pagination -->
+              <div class="swiper-pagination"></div>
+              <!-- Navigation buttons -->
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+            <div class="project-info">
+              <h3 id="detailTitle"></h3>
+              <div class="tech-stack" id="detailTech"></div>
+              <ul class="feature-list" id="detailFeatures"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="fotter">
+      <div class="container-6 is-flip">
+        <div
+          data-w-id="9336ad82-8d55-5d89-7651-1e301d534367"
+          class="txt-row-2 is-8"
+        >
+          <div class="mbm-ex-div-4">
+            <div class="ivy-xl-6">Mari kita <br />menciptakan</div>
+          </div>
+          <div class="mbm-ex-div-4">
+            <div class="clash-xl-6 _02">sesuatu</div>
+          </div>
+        </div>
+        <div
+          data-w-id="9336ad82-8d55-5d89-7651-1e301d53436e"
+          class="txt-row-2"
+        >
+          <div class="mbm-ex-div-4">
+            <div class="clash-xl-6 _01">bermakna</div>
+          </div>
+        </div>
+        <div
+          data-w-id="9336ad82-8d55-5d89-7651-1e301d534372"
+          class="txt-row-2 is-25"
+        >
+          <div class="mbm-ex-div-4">
+            <div class="ivy-xl-6 _02">
+              <strong class="bold-text-10">BERSAMA-SAMA</strong> (tapi tidak selamanya :D )
+            </div>
+          </div>
+        </div>
+        <a
+          data-w-id="b0b30e2b-c3e2-c6da-3ea3-2471cfaae5b1"
+          href="kontak.html"
+          class="btn-parent ab-btm bg-yellow w-inline-block"
+          ><div class="btn-txt-sm">Hubungi Saya 🤟🏼</div>
+          <div class="btn-txt-sm-ap">Hubungi Saya 🤟🏼</div>
+          <div class="card-whipe bg-yellow-shade">
+            <div class="link-container"></div></div></a
+        ><link rel="prefetch" href="kontak.html" />
+      </div>
+    </section>
+    <div class="w-layout-grid footer-1">
+      <div
+        id="w-node-_54d85170-d8b9-6db5-d002-647699f200ee-2daa5a2e"
+        class="credits-box"
+      >
+        <div class="text-block-33">
+          © copy right - Marshall Octav Ramadhan 2025
+        </div>
+      </div>
+    </div>
+  <nav>
+    <script
+      src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=61b74db330d7740923e4176b"
+      type="text/javascript"
+      integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.prod.website-files.com/61b74db330d7740923e4176b/js/webflow.schunk.879269d9f83f08c8.js"
+      type="text/javascript"
+    ></script>
+    <script
+      src="https://cdn.prod.website-files.com/61b74db330d7740923e4176b/js/webflow.schunk.42b82a8a93576e2e.js"
+      type="text/javascript"
+    ></script>
+    <script
+      src="https://cdn.prod.website-files.com/61b74db330d7740923e4176b/js/webflow.563052d1.a039c6e9b7535615.js"
+      type="text/javascript"
+    ></script>
+    <script src="https://cdn.prod.website-files.com/6330c0ebacf06abbc83b6eb3/64103732523ba652052e0223_lenis-bundled.txt"></script>
+    <!-- Swiper JS -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script>
+     
+
+      // Project data
+      const projects = {
+        absensi: {
+          title: "Sistem Absensi Digital",
+          tech: ["Laravel", "PHP", "JavaScript"],
+          features: [
+            "Webcam Integration", 
+            "Real-time Absen", 
+            "Geolocation Tracking"
+          ],
+          images: [
+            "storage/absensi_admin.png",
+            "storage/absensi_user1.png",
+            "storage/absensi_user2.png"
+          ]
+        },
+        figma: {
+          title: "Desain Figma Aplikasi",
+          tech: ["Figma", "UI/UX", "Prototyping"],
+          features: [
+            "User Flow Design", 
+            "Interactive Prototypes", 
+            "Design System"
+          ],
+          images: [
+            "storage/figma2.png"
+          ]
+        },
+        kepribadian: {
+          title: "Web Tes Kepribadian",
+          tech: ["HTML/CSS", "JavaScript", "MBTI"],
+          features: [
+            "Personality Assessment", 
+            "Result Analysis", 
+            "Responsive Design"
+          ],
+          images: [
+            "storage/mbti_user1.png",
+            "storage/mbti_user2.png",
+            "storage/mbti_user3.png"
+          ]
+        },
+        ecommerce: {
+          title: "Web E-Commerce Produk",
+          tech: ["React", "Node.js", "MongoDB"],
+          features: [
+            "Product Catalog", 
+            "Cart & Checkout", 
+            "Payment Integration"
+          ],
+          images: [
+            "storage/produk.jpeg"
+          ]
+        },
+        caffe: {
+          title: "Web E-Commerce Caffe",
+          tech: ["Vue.js", "Express", "MySQL"],
+          features: [
+            "Menu Management", 
+            "Online Ordering", 
+            "Reservation System"
+          ],
+          images: [
+            "storage/caffe_admin.png",
+            "storage/caffe_user.png"
+          ]
+        }
+      };
+
+      // Initialize Swiper
+      let swiper;
+
+      // Project card click handler
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('click', function() {
+          const projectId = this.getAttribute('data-project');
+          const project = projects[projectId];
+          
+          // Set project details
+          document.getElementById('detailTitle').textContent = project.title;
+          
+          // Set tech stack
+          const techContainer = document.getElementById('detailTech');
+          techContainer.innerHTML = '';
+          project.tech.forEach(tech => {
+            const chip = document.createElement('div');
+            chip.className = 'tech-chip';
+            chip.textContent = tech;
+            techContainer.appendChild(chip);
+          });
+          
+          // Set features
+          const featuresContainer = document.getElementById('detailFeatures');
+          featuresContainer.innerHTML = '';
+          project.features.forEach(feature => {
+            const li = document.createElement('li');
+            li.innerHTML = `<span class="li-decor"></span>${feature}`;
+            featuresContainer.appendChild(li);
+          });
+          
+          // Set images
+          const swiperWrapper = document.getElementById('swiperWrapper');
+          swiperWrapper.innerHTML = '';
+          project.images.forEach(image => {
+            const slide = document.createElement('div');
+            slide.className = 'swiper-slide';
+            slide.innerHTML = `<img src="${image}" alt="${project.title}">`;
+            swiperWrapper.appendChild(slide);
+          });
+          
+          // Initialize or reinitialize Swiper
+          if (swiper) {
+            swiper.destroy();
+          }
+          
+          swiper = new Swiper('.swiper-container', {
+            loop: true,
+            pagination: {
+              el: '.swiper-pagination',
+              clickable: true,
+            },
+            navigation: {
+              nextEl: '.swiper-button-next',
+              prevEl: '.swiper-button-prev',
+            },
+          });
+          
+          // Show detail modal
+          document.getElementById('projectDetail').classList.add('active');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      // Close detail modal
+      document.getElementById('closeDetail').addEventListener('click', function() {
+        document.getElementById('projectDetail').classList.remove('active');
+        document.body.style.overflow = 'auto';
+      });
+    </script>
+    <script>
+      class Scroll extends Lenis {
+        constructor() {
+          super({
+            duration: 1.5,
+            easing: (t) => (t === 1 ? 1 : 1 - Math.pow(2, -10 * t)), // https://easings.net
+            direction: "vertical",
+            smooth: true,
+            smoothTouch: false,
+            touchMultiplier: 1.5,
+          });
+
+          this.time = 0;
+          this.isActive = true;
+          this.init();
+        }
+
+        init() {
+          this.config();
+          this.render();
+          this.handleEditorView();
+        }
+
+        config() {
+          // allow scrolling on overflow elements
+          const overscroll = [
+            ...document.querySelectorAll('[data-scroll="overscroll"]'),
+          ];
+
+          if (overscroll.length > 0) {
+            overscroll.forEach((item) =>
+              item.setAttribute("onwheel", "event.stopPropagation()")
+            );
+          }
+
+          // stop and start scroll btns
+          const stop = [...document.querySelectorAll('[data-scroll="stop"]')];
+          if (stop.length > 0) {
+            stop.forEach((item) => {
+              item.onclick = () => {
+                this.stop();
+                this.isActive = false;
+              };
+            });
+          }
+
+          const start = [...document.querySelectorAll('[data-scroll="start"]')];
+          if (start.length > 0) {
+            start.forEach((item) => {
+              item.onclick = () => {
+                this.start();
+                this.isActive = true;
+              };
+            });
+          }
+
+          // toggle page scrolling
+          const toggle = [
+            ...document.querySelectorAll('[data-scroll="toggle"]'),
+          ];
+          if (toggle.length > 0) {
+            toggle.forEach((item) => {
+              item.onclick = () => {
+                if (this.isActive) {
+                  this.stop();
+                  this.isActive = false;
+                } else {
+                  this.start();
+                  this.isActive = true;
+                }
+              };
+            });
+          }
+
+          // anchor links
+          const anchor = [...document.querySelectorAll("[data-scrolllink]")];
+          if (anchor.length > 0) {
+            anchor.forEach((item) => {
+              const id = parseFloat(item.dataset.scrolllink);
+              const target = document.querySelector(
+                `[data-scrolltarget="${id}"]`
+              );
+              if (target) {
+                //console.log(id, target);
+                item.onclick = () => this.scrollTo(target);
+              }
+            });
+          }
+        }
+
+        render() {
+          this.raf((this.time += 10));
+          window.requestAnimationFrame(this.render.bind(this));
+        }
+
+        /* ---- */
+        handleEditorView() {
+          const html = document.documentElement;
+          const config = { attributes: true, childList: false, subtree: false };
+
+          const callback = (mutationList, observer) => {
+            for (const mutation of mutationList) {
+              if (mutation.type === "attributes") {
+                const btn = document.querySelector(
+                  ".w-editor-bem-EditSiteButton"
+                );
+                const bar = document.querySelector(
+                  ".w-editor-bem-EditorMainMenu"
+                );
+                const addTrig = (target) =>
+                  target.addEventListener("click", () => this.destroy());
+
+                if (btn) addTrig(btn);
+                if (bar) addTrig(bar);
+              }
+            }
+          };
+
+          const observer = new MutationObserver(callback);
+          observer.observe(html, config);
+        }
+      }
+
+      window.SmoothScroll = new Scroll();
+    </script>
+    <script src="https://min30327.github.io/luxy.js/dist/js/luxy.js"></script>
+
+    <script charset="utf-8">
+      var isMobile = /iPhone|iPad|Android/i.test(navigator.userAgent);
+      if (!isMobile) {
+        luxy.init({
+          wrapper: "#luxy",
+          wrapperSpeed: 0.065,
+        });
+      }
+    </script>
+  </body>
+</html>
